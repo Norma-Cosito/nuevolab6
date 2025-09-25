@@ -32,6 +32,7 @@ class DogController extends Controller
         $dog = Dog::create($request->only('nombre'));
         return response()->json($dog, 201);
     }
+    ///get by id
     public function show($id)
     {
         $dog = Dog::find($id);
